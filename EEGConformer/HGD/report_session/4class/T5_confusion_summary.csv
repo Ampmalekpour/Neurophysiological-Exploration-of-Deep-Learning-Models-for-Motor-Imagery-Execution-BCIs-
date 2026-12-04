@@ -1,0 +1,9 @@
+Method,Pooled acc,Per-class recall,Predicted share per class,Mean majority-class acc,Folds predicting one class ≥90%
+22ch,90.71,"feet 89.5, left_hand 91.2, rest 92.0, right_hand 90.2","feet 24.1, left_hand 25.6, rest 25.0, right_hand 25.3",25.00,0 / 14
+Ours,89.29,"feet 90.7, left_hand 88.4, rest 89.8, right_hand 88.2","feet 24.8, left_hand 25.7, rest 24.2, right_hand 25.3",25.00,0 / 14
+CSP,86.38,"feet 86.8, left_hand 85.2, rest 85.7, right_hand 87.9","feet 25.0, left_hand 25.0, rest 23.5, right_hand 26.5",25.00,0 / 14
+RLF,88.39,"feet 92.3, left_hand 86.2, rest 87.3, right_hand 87.7","feet 25.9, left_hand 25.4, rest 22.9, right_hand 25.8",25.00,0 / 14
+MI,87.32,"feet 91.4, left_hand 86.1, rest 86.2, right_hand 85.5","feet 25.8, left_hand 25.6, rest 22.9, right_hand 25.8",25.00,0 / 14
+Fixed sensorimotor,88.17,"feet 90.4, left_hand 88.4, rest 87.0, right_hand 87.0","feet 25.8, left_hand 25.7, rest 23.3, right_hand 25.1",25.00,0 / 14
+ERD-only,85.62,"feet 90.2, left_hand 87.0, rest 80.0, right_hand 85.4","feet 27.4, left_hand 25.8, rest 21.2, right_hand 25.5",25.00,0 / 14
+Random (mean of draws),86.24,"feet 88.3, left_hand 84.5, rest 86.2, right_hand 86.0","feet 25.1, left_hand 25.2, rest 23.4, right_hand 26.3",25.00,0 / 70

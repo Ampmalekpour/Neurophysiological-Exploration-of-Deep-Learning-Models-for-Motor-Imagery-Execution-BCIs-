@@ -1,0 +1,17 @@
+Method,True class,pred left_hand,pred right_hand
+22ch,left_hand,511,49
+22ch,right_hand,63,497
+Ours,left_hand,501,59
+Ours,right_hand,64,496
+CSP,left_hand,500,60
+CSP,right_hand,82,478
+RLF,left_hand,497,63
+RLF,right_hand,69,491
+MI,left_hand,448,112
+MI,right_hand,69,491
+Fixed sensorimotor,left_hand,483,77
+Fixed sensorimotor,right_hand,76,484
+ERD-only,left_hand,488,72
+ERD-only,right_hand,68,492
+Random (mean of draws),left_hand,2389,411
+Random (mean of draws),right_hand,405,2395

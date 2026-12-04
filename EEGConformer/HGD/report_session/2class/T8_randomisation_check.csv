@@ -1,0 +1,5 @@
+Attribution,"Spearman(trained, untrained model)",95% CI,n subjects
+grad,0.042,"[0.002, 0.081]",14
+grad_x_input,0.004,"[-0.040, 0.049]",14
+integrated_gradients,-0.005,"[-0.058, 0.049]",14
+smoothgrad,0.039,"[-0.001, 0.080]",14

@@ -1,0 +1,365 @@
+{
+ "model": "EEGConformer",
+ "class_mode": "2class",
+ "dataset": "Schirrmeister2017",
+ "note_dataset": "High-Gamma Dataset (Schirrmeister2017): EXECUTED movements, 14 subjects, official training runs (~880 trials) and test runs (~160 trials).",
+ "sfreq_hz": "per profile (profiles[*].sfreq)",
+ "ems_params": {
+  "factor_new": 0.001,
+  "init_block_size": 1000,
+  "used_when": "profile norm == 'ems'"
+ },
+ "split_key": "run",
+ "duplicated_recordings_dropped": {},
+ "holdout_when_no_genuine_test_run": {
+  "trials_4class": 160,
+  "max_fraction": 0.2
+ },
+ "event_duration_s": 4.0,
+ "profiles": {
+  "original": {
+   "sfreq": 500,
+   "band_hz": [
+    4.0,
+    125.0
+   ],
+   "iir": {
+    "order": 4,
+    "ftype": "butter"
+   },
+   "window_s": [
+    0.0,
+    4.0
+   ],
+   "norm": "ems",
+   "car": true,
+   "lr": 0.001,
+   "weight_decay": 0.0001,
+   "scheduler": "plateau",
+   "plateau_factor": 0.5,
+   "plateau_patience": 10,
+   "max_epochs": 100,
+   "patience": 100,
+   "batch_size": 32,
+   "label_smoothing": 0.0,
+   "grad_clip": null,
+   "dropout": 0.6,
+   "augment": "sr",
+   "select_on": "val_acc",
+   "min_select_epoch": 20
+  },
+  "song2022": {
+   "sfreq": 250,
+   "band_hz": [
+    4.0,
+    40.0
+   ],
+   "iir": {
+    "order": 4,
+    "ftype": "butter"
+   },
+   "window_s": [
+    0.0,
+    4.0
+   ],
+   "norm": "ems",
+   "car": true,
+   "lr": 0.0002,
+   "weight_decay": 0.0,
+   "scheduler": "none",
+   "plateau_factor": 0.5,
+   "plateau_patience": 10,
+   "max_epochs": 300,
+   "patience": 100,
+   "batch_size": 72,
+   "label_smoothing": 0.0,
+   "grad_clip": null,
+   "dropout": 0.6,
+   "augment": "sr",
+   "select_on": "val_acc",
+   "min_select_epoch": 20,
+   "betas": [
+    0.5,
+    0.999
+   ]
+  },
+  "song2022_wide": {
+   "sfreq": 250,
+   "band_hz": [
+    4.0,
+    100.0
+   ],
+   "iir": {
+    "order": 4,
+    "ftype": "butter"
+   },
+   "window_s": [
+    0.0,
+    4.0
+   ],
+   "norm": "ems",
+   "car": true,
+   "lr": 0.0002,
+   "weight_decay": 0.0,
+   "scheduler": "none",
+   "plateau_factor": 0.5,
+   "plateau_patience": 10,
+   "max_epochs": 300,
+   "patience": 100,
+   "batch_size": 72,
+   "label_smoothing": 0.0,
+   "grad_clip": null,
+   "dropout": 0.6,
+   "augment": "sr",
+   "select_on": "val_acc",
+   "min_select_epoch": 20,
+   "betas": [
+    0.5,
+    0.999
+   ]
+  }
+ },
+ "augmentation": {
+  "mixup_alpha": 0.2,
+  "scale": [
+   0.8,
+   1.2
+  ],
+  "noise_rel_std": 0.05,
+  "channel_drop_p": 0.1,
+  "sr_segments": 8
+ },
+ "profile_default": "original",
+ "band": "narrow",
+ "tune_candidates": [
+  "original",
+  "song2022"
+ ],
+ "profile_selection": {
+  "class_mode": "2class",
+  "rule": "leave-one-subject-out mean validation accuracy",
+  "per_subject": {
+   "1": "song2022",
+   "2": "song2022",
+   "3": "song2022",
+   "4": "song2022",
+   "5": "song2022",
+   "6": "song2022",
+   "7": "song2022",
+   "8": "song2022",
+   "9": "song2022",
+   "10": "song2022",
+   "11": "song2022",
+   "12": "song2022",
+   "13": "song2022",
+   "14": "song2022"
+  },
+  "overall": "song2022",
+  "unanimous": true,
+  "validation_accuracy": {
+   "original": {
+    "1": 0.65,
+    "2": 0.9411764705882353,
+    "3": 1.0,
+    "4": 1.0,
+    "5": 0.7666666666666667,
+    "6": 0.9181818181818182,
+    "7": 0.6545454545454545,
+    "8": 0.9390243902439024,
+    "9": 0.6363636363636364,
+    "10": 0.9727272727272728,
+    "11": 0.7,
+    "12": 0.9818181818181818,
+    "13": 0.86,
+    "14": 1.0
+   },
+   "song2022": {
+    "1": 0.85,
+    "2": 0.9607843137254902,
+    "3": 0.990909090909091,
+    "4": 1.0,
+    "5": 0.9,
+    "6": 0.9545454545454546,
+    "7": 0.8636363636363636,
+    "8": 0.9634146341463414,
+    "9": 0.9,
+    "10": 0.9818181818181818,
+    "11": 0.8090909090909091,
+    "12": 1.0,
+    "13": 0.86,
+    "14": 1.0
+   }
+  },
+  "mean_validation_accuracy": {
+   "original": 0.8586074207953691,
+   "song2022": 0.9310142105622736
+  },
+  "seed": 42,
+  "candidates": [
+   "original",
+   "song2022"
+  ]
+ },
+ "env_overrides": {
+  "EEG_PROFILE": null,
+  "EEG_MAX_EPOCHS": null,
+  "EEG_PATIENCE": null
+ },
+ "model_fixed": {
+  "n_filters_time": 40,
+  "filter_time_length": 25,
+  "pool": [
+   75,
+   15
+  ],
+  "size_per_class": {
+   "2class": {
+    "att_depth": 2,
+    "att_heads": 4
+   },
+   "4class": {
+    "att_depth": 6,
+    "att_heads": 10
+   }
+  }
+ },
+ "optimizer": "AdamW (betas per profile)",
+ "scheduler": "per profile: plateau = ReduceLROnPlateau on VALIDATION loss; cosine; none. Refit replays the plateau learning rates of the first fit",
+ "checkpoint_rule": "lowest validation loss, early stopping with patience; refit keeps final weights",
+ "folds": "train on the official HGD training runs (last 25% = validation, chronological), refit on all training runs, test once on the official test runs",
+ "protocol": {
+  "name": "session",
+  "val_fraction": 0.25,
+  "refit": true,
+  "min_refit_epochs": 20,
+  "fixed_epochs": false,
+  "seed_ensemble": true
+ },
+ "attribution": {
+  "methods": [
+   "grad",
+   "grad_x_input",
+   "integrated_gradients",
+   "smoothgrad"
+  ],
+  "ig_steps": 32,
+  "smoothgrad_samples": 12,
+  "smoothgrad_noise_std": 0.1,
+  "target": "pre-softmax logit of the true class",
+  "computed_on": "validation block of each fold"
+ },
+ "faithfulness": {
+  "k": [
+   2,
+   4,
+   6
+  ],
+  "random_draws": 10,
+  "removal": "channel set to 0 (its standardised mean) on the TEST block; evaluation only, never used for any choice",
+  "ranking": "mean of the four attribution maps from the VALIDATION block"
+ },
+ "randomisation_check": "Spearman between trained-model and untrained-model saliency",
+ "erd": {
+  "baseline_s": [
+   -0.5,
+   0.0
+  ],
+  "active_s": [
+   1.0,
+   3.0
+  ],
+  "sfreq_hz": 128,
+  "band_hz": [
+   8.0,
+   30.0
+  ],
+  "standardisation": "none"
+ },
+ "physiology_exploratory": {
+  "sfreq_hz": 250,
+  "bands_hz": {
+   "theta": [
+    4.0,
+    8.0
+   ],
+   "mu": [
+    8.0,
+    13.0
+   ],
+   "beta": [
+    13.0,
+    30.0
+   ],
+   "lowgamma": [
+    30.0,
+    40.0
+   ],
+   "highgamma": [
+    60.0,
+    90.0
+   ]
+  },
+  "epoch_s": [
+   -1.0,
+   5.0
+  ],
+  "used_for_decisions": false
+ },
+ "full_channels": [
+  "FC5",
+  "FC3",
+  "FC1",
+  "FCz",
+  "FC2",
+  "FC4",
+  "FC6",
+  "C5",
+  "C3",
+  "C1",
+  "Cz",
+  "C2",
+  "C4",
+  "C6",
+  "CP5",
+  "CP3",
+  "CP1",
+  "CPz",
+  "CP2",
+  "CP4",
+  "CP6",
+  "Pz"
+ ],
+ "reduced_n_channels": 12,
+ "seeds": [
+  42,
+  43,
+  44
+ ],
+ "subject_ids": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14
+ ],
+ "label_names": [
+  "feet",
+  "left_hand",
+  "rest",
+  "right_hand"
+ ],
+ "versions": {
+  "torch": "2.0.1+cu118",
+  "mne": "1.9.0",
+  "numpy": "1.26.4"
+ }
+}

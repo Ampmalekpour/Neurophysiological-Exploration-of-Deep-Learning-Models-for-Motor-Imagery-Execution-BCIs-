@@ -1,0 +1,449 @@
+Method,Subject,True class,pred feet,pred left_hand,pred rest,pred right_hand
+22ch,S01,feet,32,0,6,2
+22ch,S01,left_hand,0,37,0,3
+22ch,S01,rest,2,0,37,1
+22ch,S01,right_hand,0,5,0,35
+22ch,S02,feet,38,0,2,0
+22ch,S02,left_hand,0,40,0,0
+22ch,S02,rest,8,1,31,0
+22ch,S02,right_hand,0,6,0,34
+22ch,S03,feet,37,0,3,0
+22ch,S03,left_hand,0,39,0,1
+22ch,S03,rest,1,0,39,0
+22ch,S03,right_hand,0,1,0,39
+22ch,S04,feet,40,0,0,0
+22ch,S04,left_hand,0,40,0,0
+22ch,S04,rest,2,0,37,1
+22ch,S04,right_hand,0,0,0,40
+22ch,S05,feet,37,1,2,0
+22ch,S05,left_hand,0,29,0,11
+22ch,S05,rest,1,0,39,0
+22ch,S05,right_hand,0,0,0,40
+22ch,S06,feet,38,0,2,0
+22ch,S06,left_hand,0,38,0,2
+22ch,S06,rest,4,0,36,0
+22ch,S06,right_hand,0,4,1,35
+22ch,S07,feet,39,0,1,0
+22ch,S07,left_hand,0,33,0,7
+22ch,S07,rest,3,0,37,0
+22ch,S07,right_hand,1,5,0,34
+22ch,S08,feet,40,0,0,0
+22ch,S08,left_hand,0,35,0,5
+22ch,S08,rest,0,0,40,0
+22ch,S08,right_hand,0,4,0,36
+22ch,S09,feet,29,4,2,5
+22ch,S09,left_hand,1,32,1,6
+22ch,S09,rest,2,0,34,4
+22ch,S09,right_hand,1,5,0,34
+22ch,S10,feet,38,0,2,0
+22ch,S10,left_hand,0,40,0,0
+22ch,S10,rest,4,1,35,0
+22ch,S10,right_hand,0,0,0,40
+22ch,S11,feet,37,2,0,1
+22ch,S11,left_hand,0,33,0,7
+22ch,S11,rest,2,2,36,0
+22ch,S11,right_hand,1,16,0,23
+22ch,S12,feet,17,0,23,0
+22ch,S12,left_hand,0,40,0,0
+22ch,S12,rest,1,0,38,1
+22ch,S12,right_hand,0,0,0,40
+22ch,S13,feet,39,0,0,1
+22ch,S13,left_hand,1,36,0,3
+22ch,S13,rest,2,0,38,0
+22ch,S13,right_hand,0,4,1,35
+22ch,S14,feet,40,0,0,0
+22ch,S14,left_hand,0,39,0,1
+22ch,S14,rest,1,1,38,0
+22ch,S14,right_hand,0,0,0,40
+Ours,S01,feet,32,1,6,1
+Ours,S01,left_hand,0,36,0,4
+Ours,S01,rest,1,0,36,3
+Ours,S01,right_hand,0,7,1,32
+Ours,S02,feet,35,0,5,0
+Ours,S02,left_hand,0,39,0,1
+Ours,S02,rest,5,1,33,1
+Ours,S02,right_hand,0,4,0,36
+Ours,S03,feet,40,0,0,0
+Ours,S03,left_hand,0,36,1,3
+Ours,S03,rest,1,0,39,0
+Ours,S03,right_hand,0,0,0,40
+Ours,S04,feet,40,0,0,0
+Ours,S04,left_hand,0,40,0,0
+Ours,S04,rest,5,0,34,1
+Ours,S04,right_hand,0,0,0,40
+Ours,S05,feet,39,0,1,0
+Ours,S05,left_hand,0,35,0,5
+Ours,S05,rest,3,0,37,0
+Ours,S05,right_hand,0,2,0,38
+Ours,S06,feet,40,0,0,0
+Ours,S06,left_hand,0,33,0,7
+Ours,S06,rest,3,0,36,1
+Ours,S06,right_hand,0,1,1,38
+Ours,S07,feet,38,1,1,0
+Ours,S07,left_hand,0,31,0,9
+Ours,S07,rest,3,0,37,0
+Ours,S07,right_hand,1,9,0,30
+Ours,S08,feet,40,0,0,0
+Ours,S08,left_hand,0,37,0,3
+Ours,S08,rest,0,0,40,0
+Ours,S08,right_hand,0,2,0,38
+Ours,S09,feet,31,5,1,3
+Ours,S09,left_hand,4,31,1,4
+Ours,S09,rest,5,0,32,3
+Ours,S09,right_hand,2,10,0,28
+Ours,S10,feet,29,0,11,0
+Ours,S10,left_hand,0,39,0,1
+Ours,S10,rest,4,1,35,0
+Ours,S10,right_hand,0,0,0,40
+Ours,S11,feet,34,2,0,4
+Ours,S11,left_hand,0,31,1,8
+Ours,S11,rest,1,6,33,0
+Ours,S11,right_hand,1,14,0,25
+Ours,S12,feet,34,0,6,0
+Ours,S12,left_hand,0,36,0,4
+Ours,S12,rest,3,0,36,1
+Ours,S12,right_hand,0,1,0,39
+Ours,S13,feet,39,1,0,0
+Ours,S13,left_hand,1,34,0,5
+Ours,S13,rest,2,0,38,0
+Ours,S13,right_hand,1,7,0,32
+Ours,S14,feet,37,2,0,1
+Ours,S14,left_hand,0,37,3,0
+Ours,S14,rest,2,1,37,0
+Ours,S14,right_hand,0,2,0,38
+CSP,S01,feet,29,1,9,1
+CSP,S01,left_hand,0,35,0,5
+CSP,S01,rest,4,0,36,0
+CSP,S01,right_hand,0,8,0,32
+CSP,S02,feet,35,0,5,0
+CSP,S02,left_hand,0,40,0,0
+CSP,S02,rest,10,2,28,0
+CSP,S02,right_hand,0,10,0,30
+CSP,S03,feet,36,0,4,0
+CSP,S03,left_hand,0,37,1,2
+CSP,S03,rest,2,0,38,0
+CSP,S03,right_hand,0,0,0,40
+CSP,S04,feet,40,0,0,0
+CSP,S04,left_hand,0,40,0,0
+CSP,S04,rest,12,0,27,1
+CSP,S04,right_hand,0,1,0,39
+CSP,S05,feet,36,0,4,0
+CSP,S05,left_hand,0,34,0,6
+CSP,S05,rest,0,0,39,1
+CSP,S05,right_hand,0,6,0,34
+CSP,S06,feet,40,0,0,0
+CSP,S06,left_hand,0,31,0,9
+CSP,S06,rest,6,0,33,1
+CSP,S06,right_hand,0,1,1,38
+CSP,S07,feet,36,2,2,0
+CSP,S07,left_hand,0,31,0,9
+CSP,S07,rest,3,0,37,0
+CSP,S07,right_hand,1,8,0,31
+CSP,S08,feet,40,0,0,0
+CSP,S08,left_hand,0,25,0,15
+CSP,S08,rest,1,0,39,0
+CSP,S08,right_hand,0,0,0,40
+CSP,S09,feet,30,4,1,5
+CSP,S09,left_hand,2,23,1,14
+CSP,S09,rest,7,0,28,5
+CSP,S09,right_hand,4,4,0,32
+CSP,S10,feet,38,0,2,0
+CSP,S10,left_hand,0,40,0,0
+CSP,S10,rest,8,1,29,2
+CSP,S10,right_hand,0,0,0,40
+CSP,S11,feet,30,3,0,7
+CSP,S11,left_hand,3,27,1,9
+CSP,S11,rest,3,2,35,0
+CSP,S11,right_hand,1,14,0,25
+CSP,S12,feet,29,0,11,0
+CSP,S12,left_hand,0,40,0,0
+CSP,S12,rest,2,1,36,1
+CSP,S12,right_hand,0,0,0,40
+CSP,S13,feet,31,5,4,0
+CSP,S13,left_hand,1,34,0,5
+CSP,S13,rest,1,0,39,0
+CSP,S13,right_hand,0,4,1,35
+CSP,S14,feet,36,1,0,3
+CSP,S14,left_hand,0,40,0,0
+CSP,S14,rest,2,2,36,0
+CSP,S14,right_hand,0,4,0,36
+RLF,S01,feet,36,0,3,1
+RLF,S01,left_hand,0,31,0,9
+RLF,S01,rest,3,1,36,0
+RLF,S01,right_hand,0,8,1,31
+RLF,S02,feet,39,0,1,0
+RLF,S02,left_hand,0,40,0,0
+RLF,S02,rest,18,2,20,0
+RLF,S02,right_hand,0,6,0,34
+RLF,S03,feet,39,0,1,0
+RLF,S03,left_hand,0,36,1,3
+RLF,S03,rest,1,0,39,0
+RLF,S03,right_hand,0,0,0,40
+RLF,S04,feet,40,0,0,0
+RLF,S04,left_hand,0,40,0,0
+RLF,S04,rest,1,0,38,1
+RLF,S04,right_hand,0,1,0,39
+RLF,S05,feet,38,1,1,0
+RLF,S05,left_hand,0,36,0,4
+RLF,S05,rest,3,0,37,0
+RLF,S05,right_hand,0,5,0,35
+RLF,S06,feet,40,0,0,0
+RLF,S06,left_hand,0,32,0,8
+RLF,S06,rest,1,0,39,0
+RLF,S06,right_hand,0,2,1,37
+RLF,S07,feet,36,2,2,0
+RLF,S07,left_hand,0,32,0,8
+RLF,S07,rest,4,0,36,0
+RLF,S07,right_hand,1,7,0,32
+RLF,S08,feet,40,0,0,0
+RLF,S08,left_hand,1,30,0,9
+RLF,S08,rest,1,0,39,0
+RLF,S08,right_hand,0,3,0,37
+RLF,S09,feet,30,4,1,5
+RLF,S09,left_hand,2,30,1,7
+RLF,S09,rest,4,0,31,5
+RLF,S09,right_hand,0,11,0,29
+RLF,S10,feet,36,0,4,0
+RLF,S10,left_hand,0,40,0,0
+RLF,S10,rest,8,1,31,0
+RLF,S10,right_hand,0,0,0,40
+RLF,S11,feet,37,2,0,1
+RLF,S11,left_hand,3,26,1,10
+RLF,S11,rest,1,3,36,0
+RLF,S11,right_hand,1,16,0,23
+RLF,S12,feet,35,0,5,0
+RLF,S12,left_hand,0,39,0,1
+RLF,S12,rest,7,0,32,1
+RLF,S12,right_hand,0,1,0,39
+RLF,S13,feet,38,1,0,1
+RLF,S13,left_hand,1,31,0,8
+RLF,S13,rest,2,0,36,2
+RLF,S13,right_hand,1,3,0,36
+RLF,S14,feet,33,3,0,4
+RLF,S14,left_hand,0,40,0,0
+RLF,S14,rest,0,1,39,0
+RLF,S14,right_hand,0,1,0,39
+MI,S01,feet,32,1,7,0
+MI,S01,left_hand,0,37,0,3
+MI,S01,rest,2,2,36,0
+MI,S01,right_hand,0,13,0,27
+MI,S02,feet,37,0,3,0
+MI,S02,left_hand,0,38,0,2
+MI,S02,rest,21,2,17,0
+MI,S02,right_hand,0,7,0,33
+MI,S03,feet,38,0,2,0
+MI,S03,left_hand,0,37,0,3
+MI,S03,rest,2,0,38,0
+MI,S03,right_hand,0,1,0,39
+MI,S04,feet,39,0,1,0
+MI,S04,left_hand,0,40,0,0
+MI,S04,rest,2,0,37,1
+MI,S04,right_hand,0,2,0,38
+MI,S05,feet,40,0,0,0
+MI,S05,left_hand,0,36,0,4
+MI,S05,rest,3,0,37,0
+MI,S05,right_hand,0,6,0,34
+MI,S06,feet,39,0,1,0
+MI,S06,left_hand,0,31,0,9
+MI,S06,rest,2,0,37,1
+MI,S06,right_hand,0,1,1,38
+MI,S07,feet,37,2,1,0
+MI,S07,left_hand,0,23,0,17
+MI,S07,rest,3,0,37,0
+MI,S07,right_hand,1,6,0,33
+MI,S08,feet,40,0,0,0
+MI,S08,left_hand,0,31,0,9
+MI,S08,rest,1,0,39,0
+MI,S08,right_hand,0,3,0,37
+MI,S09,feet,30,3,1,6
+MI,S09,left_hand,1,25,1,13
+MI,S09,rest,6,0,29,5
+MI,S09,right_hand,3,4,0,33
+MI,S10,feet,36,0,4,0
+MI,S10,left_hand,0,40,0,0
+MI,S10,rest,4,1,32,3
+MI,S10,right_hand,0,0,0,40
+MI,S11,feet,38,1,0,1
+MI,S11,left_hand,1,33,1,5
+MI,S11,rest,1,4,35,0
+MI,S11,right_hand,2,16,0,22
+MI,S12,feet,37,0,3,0
+MI,S12,left_hand,0,40,0,0
+MI,S12,rest,7,0,32,1
+MI,S12,right_hand,0,1,0,39
+MI,S13,feet,39,1,0,0
+MI,S13,left_hand,1,34,0,5
+MI,S13,rest,2,0,38,0
+MI,S13,right_hand,0,11,1,28
+MI,S14,feet,30,2,1,7
+MI,S14,left_hand,0,37,0,3
+MI,S14,rest,0,1,39,0
+MI,S14,right_hand,0,1,1,38
+Fixed sensorimotor,S01,feet,33,0,6,1
+Fixed sensorimotor,S01,left_hand,0,27,0,13
+Fixed sensorimotor,S01,rest,2,0,36,2
+Fixed sensorimotor,S01,right_hand,0,4,1,35
+Fixed sensorimotor,S02,feet,38,0,2,0
+Fixed sensorimotor,S02,left_hand,0,38,0,2
+Fixed sensorimotor,S02,rest,20,1,18,1
+Fixed sensorimotor,S02,right_hand,0,6,0,34
+Fixed sensorimotor,S03,feet,39,0,1,0
+Fixed sensorimotor,S03,left_hand,0,39,0,1
+Fixed sensorimotor,S03,rest,3,0,37,0
+Fixed sensorimotor,S03,right_hand,0,2,0,38
+Fixed sensorimotor,S04,feet,40,0,0,0
+Fixed sensorimotor,S04,left_hand,0,40,0,0
+Fixed sensorimotor,S04,rest,3,0,36,1
+Fixed sensorimotor,S04,right_hand,0,1,0,39
+Fixed sensorimotor,S05,feet,34,1,5,0
+Fixed sensorimotor,S05,left_hand,0,35,0,5
+Fixed sensorimotor,S05,rest,1,0,39,0
+Fixed sensorimotor,S05,right_hand,0,6,0,34
+Fixed sensorimotor,S06,feet,37,0,3,0
+Fixed sensorimotor,S06,left_hand,0,34,0,6
+Fixed sensorimotor,S06,rest,1,0,39,0
+Fixed sensorimotor,S06,right_hand,0,1,1,38
+Fixed sensorimotor,S07,feet,37,2,1,0
+Fixed sensorimotor,S07,left_hand,0,32,0,8
+Fixed sensorimotor,S07,rest,2,0,38,0
+Fixed sensorimotor,S07,right_hand,1,10,0,29
+Fixed sensorimotor,S08,feet,40,0,0,0
+Fixed sensorimotor,S08,left_hand,0,33,0,7
+Fixed sensorimotor,S08,rest,0,0,40,0
+Fixed sensorimotor,S08,right_hand,0,2,0,38
+Fixed sensorimotor,S09,feet,35,3,0,2
+Fixed sensorimotor,S09,left_hand,3,29,1,7
+Fixed sensorimotor,S09,rest,7,0,33,0
+Fixed sensorimotor,S09,right_hand,6,5,0,29
+Fixed sensorimotor,S10,feet,36,0,4,0
+Fixed sensorimotor,S10,left_hand,0,39,0,1
+Fixed sensorimotor,S10,rest,10,1,29,0
+Fixed sensorimotor,S10,right_hand,0,0,0,40
+Fixed sensorimotor,S11,feet,35,3,0,2
+Fixed sensorimotor,S11,left_hand,0,35,1,4
+Fixed sensorimotor,S11,rest,1,4,35,0
+Fixed sensorimotor,S11,right_hand,1,18,0,21
+Fixed sensorimotor,S12,feet,34,0,6,0
+Fixed sensorimotor,S12,left_hand,0,40,0,0
+Fixed sensorimotor,S12,rest,6,0,33,1
+Fixed sensorimotor,S12,right_hand,0,0,0,40
+Fixed sensorimotor,S13,feet,37,1,2,0
+Fixed sensorimotor,S13,left_hand,1,35,0,4
+Fixed sensorimotor,S13,rest,2,0,38,0
+Fixed sensorimotor,S13,right_hand,0,5,1,34
+Fixed sensorimotor,S14,feet,31,2,0,7
+Fixed sensorimotor,S14,left_hand,0,39,0,1
+Fixed sensorimotor,S14,rest,3,1,36,0
+Fixed sensorimotor,S14,right_hand,0,2,0,38
+ERD-only,S01,feet,28,1,8,3
+ERD-only,S01,left_hand,0,31,0,9
+ERD-only,S01,rest,3,1,35,1
+ERD-only,S01,right_hand,0,8,0,32
+ERD-only,S02,feet,40,0,0,0
+ERD-only,S02,left_hand,0,37,0,3
+ERD-only,S02,rest,15,0,24,1
+ERD-only,S02,right_hand,0,3,0,37
+ERD-only,S03,feet,32,0,8,0
+ERD-only,S03,left_hand,0,39,0,1
+ERD-only,S03,rest,1,1,38,0
+ERD-only,S03,right_hand,0,1,0,39
+ERD-only,S04,feet,37,0,2,1
+ERD-only,S04,left_hand,0,39,0,1
+ERD-only,S04,rest,2,1,36,1
+ERD-only,S04,right_hand,0,1,0,39
+ERD-only,S05,feet,37,1,2,0
+ERD-only,S05,left_hand,0,35,0,5
+ERD-only,S05,rest,1,0,39,0
+ERD-only,S05,right_hand,0,3,0,37
+ERD-only,S06,feet,40,0,0,0
+ERD-only,S06,left_hand,1,28,0,11
+ERD-only,S06,rest,18,0,21,1
+ERD-only,S06,right_hand,2,0,1,37
+ERD-only,S07,feet,39,1,0,0
+ERD-only,S07,left_hand,1,38,0,1
+ERD-only,S07,rest,10,0,30,0
+ERD-only,S07,right_hand,3,26,0,11
+ERD-only,S08,feet,37,1,1,1
+ERD-only,S08,left_hand,0,35,0,5
+ERD-only,S08,rest,0,0,40,0
+ERD-only,S08,right_hand,0,7,0,33
+ERD-only,S09,feet,30,3,0,7
+ERD-only,S09,left_hand,3,30,1,6
+ERD-only,S09,rest,6,0,28,6
+ERD-only,S09,right_hand,0,5,0,35
+ERD-only,S10,feet,40,0,0,0
+ERD-only,S10,left_hand,0,40,0,0
+ERD-only,S10,rest,9,2,28,1
+ERD-only,S10,right_hand,0,0,0,40
+ERD-only,S11,feet,33,1,0,6
+ERD-only,S11,left_hand,3,20,0,17
+ERD-only,S11,rest,2,1,37,0
+ERD-only,S11,right_hand,2,3,0,35
+ERD-only,S12,feet,37,0,3,0
+ERD-only,S12,left_hand,0,39,0,1
+ERD-only,S12,rest,12,0,27,1
+ERD-only,S12,right_hand,0,2,0,38
+ERD-only,S13,feet,38,2,0,0
+ERD-only,S13,left_hand,1,37,0,2
+ERD-only,S13,rest,3,2,35,0
+ERD-only,S13,right_hand,1,13,0,26
+ERD-only,S14,feet,37,1,1,1
+ERD-only,S14,left_hand,0,39,0,1
+ERD-only,S14,rest,9,1,30,0
+ERD-only,S14,right_hand,0,0,1,39
+Random (mean of draws),S01,feet,135,4,46,15
+Random (mean of draws),S01,left_hand,0,139,2,59
+Random (mean of draws),S01,rest,21,4,169,6
+Random (mean of draws),S01,right_hand,0,28,2,170
+Random (mean of draws),S02,feet,177,0,23,0
+Random (mean of draws),S02,left_hand,0,194,1,5
+Random (mean of draws),S02,rest,63,8,129,0
+Random (mean of draws),S02,right_hand,0,33,0,167
+Random (mean of draws),S03,feet,184,0,16,0
+Random (mean of draws),S03,left_hand,0,188,1,11
+Random (mean of draws),S03,rest,9,1,190,0
+Random (mean of draws),S03,right_hand,0,5,0,195
+Random (mean of draws),S04,feet,198,0,2,0
+Random (mean of draws),S04,left_hand,0,197,1,2
+Random (mean of draws),S04,rest,20,0,175,5
+Random (mean of draws),S04,right_hand,0,5,0,195
+Random (mean of draws),S05,feet,192,5,3,0
+Random (mean of draws),S05,left_hand,0,172,0,28
+Random (mean of draws),S05,rest,10,0,189,1
+Random (mean of draws),S05,right_hand,0,22,0,178
+Random (mean of draws),S06,feet,189,0,11,0
+Random (mean of draws),S06,left_hand,0,175,0,25
+Random (mean of draws),S06,rest,17,0,181,2
+Random (mean of draws),S06,right_hand,1,21,5,173
+Random (mean of draws),S07,feet,180,1,11,8
+Random (mean of draws),S07,left_hand,0,110,1,89
+Random (mean of draws),S07,rest,20,0,179,1
+Random (mean of draws),S07,right_hand,2,32,0,166
+Random (mean of draws),S08,feet,197,0,3,0
+Random (mean of draws),S08,left_hand,0,152,0,48
+Random (mean of draws),S08,rest,6,0,194,0
+Random (mean of draws),S08,right_hand,1,35,0,164
+Random (mean of draws),S09,feet,120,29,10,41
+Random (mean of draws),S09,left_hand,10,150,5,35
+Random (mean of draws),S09,rest,28,2,153,17
+Random (mean of draws),S09,right_hand,10,42,1,147
+Random (mean of draws),S10,feet,185,0,15,0
+Random (mean of draws),S10,left_hand,0,196,0,4
+Random (mean of draws),S10,rest,29,5,156,10
+Random (mean of draws),S10,right_hand,0,0,0,200
+Random (mean of draws),S11,feet,178,11,2,9
+Random (mean of draws),S11,left_hand,9,123,4,64
+Random (mean of draws),S11,rest,6,9,179,6
+Random (mean of draws),S11,right_hand,5,67,0,128
+Random (mean of draws),S12,feet,175,1,24,0
+Random (mean of draws),S12,left_hand,0,200,0,0
+Random (mean of draws),S12,rest,43,1,151,5
+Random (mean of draws),S12,right_hand,0,8,0,192
+Random (mean of draws),S13,feet,181,7,7,5
+Random (mean of draws),S13,left_hand,6,173,0,21
+Random (mean of draws),S13,rest,11,7,182,0
+Random (mean of draws),S13,right_hand,3,45,1,151
+Random (mean of draws),S14,feet,182,2,6,10
+Random (mean of draws),S14,left_hand,0,197,1,2
+Random (mean of draws),S14,rest,8,6,186,0
+Random (mean of draws),S14,right_hand,2,10,7,181

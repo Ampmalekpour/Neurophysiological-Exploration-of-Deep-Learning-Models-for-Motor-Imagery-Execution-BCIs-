@@ -1,0 +1,171 @@
+Attribution,Map,Pearson r,95% CI,Pearson r (|map|),Spearman r,Spearman r (|map|),n
+grad,ERD_theta_L,-0.102,"[-0.263, 0.065]",0.144,-0.097,0.157,14
+grad,ERD_theta_R,-0.039,"[-0.224, 0.149]",0.126,-0.062,0.089,14
+grad,ERD_theta_mag,0.143,"[-0.022, 0.301]",0.143,0.144,0.144,14
+grad,ERD_mu_L,-0.345,"[-0.445, -0.237]",0.214,-0.366,0.228,14
+grad,ERD_mu_R,-0.320,"[-0.411, -0.224]",0.212,-0.406,0.263,14
+grad,ERD_mu_mag,0.207,"[0.052, 0.351]",0.207,0.230,0.230,14
+grad,ERD_beta_L,-0.368,"[-0.430, -0.302]",0.376,-0.397,0.397,14
+grad,ERD_beta_R,-0.357,"[-0.436, -0.272]",0.352,-0.448,0.397,14
+grad,ERD_beta_mag,0.366,"[0.259, 0.465]",0.366,0.399,0.399,14
+grad,ERS_beta_rebound_L,-0.109,"[-0.303, 0.094]",0.198,-0.123,0.193,14
+grad,ERS_beta_rebound_R,-0.153,"[-0.296, -0.003]",0.220,-0.203,0.259,14
+grad,ERS_beta_rebound_mag,0.233,"[0.094, 0.362]",0.233,0.247,0.247,14
+grad,ERD_lowgamma_L,-0.260,"[-0.365, -0.149]",0.257,-0.323,0.287,14
+grad,ERD_lowgamma_R,-0.288,"[-0.414, -0.151]",0.266,-0.350,0.271,14
+grad,ERD_lowgamma_mag,0.249,"[0.123, 0.367]",0.249,0.301,0.301,14
+grad,ERD_highgamma_L,0.071,"[-0.096, 0.235]",0.099,0.085,0.106,14
+grad,ERD_highgamma_R,0.144,"[-0.019, 0.300]",0.018,0.161,-0.007,14
+grad,ERD_highgamma_mag,0.037,"[-0.091, 0.163]",0.037,0.044,0.044,14
+grad,logpow_8_30,-0.081,"[-0.194, 0.035]",-0.220,-0.201,-0.236,14
+grad,r2_signed,0.018,"[-0.130, 0.166]",0.180,0.001,0.160,14
+grad,r2_abs,0.180,"[0.052, 0.302]",0.180,0.160,0.160,14
+grad,TFR_ERD_dB_L,-0.437,"[-0.516, -0.351]",0.432,-0.448,0.435,14
+grad,TFR_ERD_dB_R,-0.418,"[-0.499, -0.330]",0.394,-0.465,0.405,14
+grad,TFR_ERD_dB_mag,0.412,"[0.275, 0.532]",0.412,0.428,0.428,14
+grad,ITC_4_30,-0.013,"[-0.159, 0.133]",-0.013,-0.010,-0.010,14
+grad,ERP_abs_0.2_0.8,-0.197,"[-0.337, -0.049]",-0.197,-0.197,-0.197,14
+grad,SlowPot_0.5_3,-0.084,"[-0.249, 0.085]",-0.018,-0.092,0.014,14
+grad,ERD_beta_classspecific,—,—,"0.360 [0.280, 0.436]",—,0.400,14
+grad,ERD_highgamma_classspecific,—,—,"0.052 [-0.062, 0.165]",—,0.036,14
+grad,ERD_lowgamma_classspecific,—,—,"0.256 [0.152, 0.354]",—,0.272,14
+grad,ERD_mu_classspecific,—,—,"0.208 [0.067, 0.342]",—,0.246,14
+grad,ERD_theta_classspecific,—,—,"0.123 [-0.023, 0.263]",—,0.122,14
+grad,ERS_beta_rebound_classspecific,—,—,"0.209 [0.085, 0.327]",—,0.235,14
+grad,TFR_ERD_dB_classspecific,—,—,"0.409 [0.302, 0.507]",—,0.424,14
+grad_x_input,ERD_theta_L,-0.104,"[-0.270, 0.069]",0.108,-0.087,0.134,14
+grad_x_input,ERD_theta_R,-0.018,"[-0.202, 0.168]",0.113,-0.031,0.097,14
+grad_x_input,ERD_theta_mag,0.112,"[-0.065, 0.282]",0.112,0.134,0.134,14
+grad_x_input,ERD_mu_L,-0.240,"[-0.367, -0.105]",0.147,-0.261,0.142,14
+grad_x_input,ERD_mu_R,-0.210,"[-0.329, -0.085]",0.146,-0.296,0.188,14
+grad_x_input,ERD_mu_mag,0.144,"[-0.006, 0.287]",0.144,0.153,0.153,14
+grad_x_input,ERD_beta_L,-0.276,"[-0.390, -0.155]",0.289,-0.292,0.295,14
+grad_x_input,ERD_beta_R,-0.255,"[-0.359, -0.146]",0.260,-0.336,0.302,14
+grad_x_input,ERD_beta_mag,0.282,"[0.145, 0.408]",0.282,0.310,0.310,14
+grad_x_input,ERS_beta_rebound_L,-0.044,"[-0.255, 0.171]",0.137,-0.065,0.136,14
+grad_x_input,ERS_beta_rebound_R,-0.120,"[-0.258, 0.023]",0.155,-0.174,0.202,14
+grad_x_input,ERS_beta_rebound_mag,0.153,"[0.002, 0.298]",0.153,0.170,0.170,14
+grad_x_input,ERD_lowgamma_L,-0.192,"[-0.317, -0.061]",0.179,-0.250,0.195,14
+grad_x_input,ERD_lowgamma_R,-0.201,"[-0.350, -0.042]",0.180,-0.257,0.181,14
+grad_x_input,ERD_lowgamma_mag,0.169,"[0.024, 0.307]",0.169,0.210,0.210,14
+grad_x_input,ERD_highgamma_L,0.056,"[-0.120, 0.229]",0.086,0.090,0.061,14
+grad_x_input,ERD_highgamma_R,0.157,"[0.011, 0.297]",-0.001,0.162,-0.039,14
+grad_x_input,ERD_highgamma_mag,0.026,"[-0.115, 0.166]",0.026,0.014,0.014,14
+grad_x_input,logpow_8_30,-0.076,"[-0.177, 0.026]",-0.183,-0.170,-0.187,14
+grad_x_input,r2_signed,0.038,"[-0.108, 0.181]",0.162,0.069,0.144,14
+grad_x_input,r2_abs,0.162,"[0.041, 0.278]",0.162,0.144,0.144,14
+grad_x_input,TFR_ERD_dB_L,-0.330,"[-0.462, -0.184]",0.331,-0.336,0.325,14
+grad_x_input,TFR_ERD_dB_R,-0.300,"[-0.422, -0.168]",0.287,-0.352,0.310,14
+grad_x_input,TFR_ERD_dB_mag,0.309,"[0.146, 0.457]",0.309,0.335,0.335,14
+grad_x_input,ITC_4_30,-0.027,"[-0.169, 0.116]",-0.027,-0.029,-0.029,14
+grad_x_input,ERP_abs_0.2_0.8,-0.207,"[-0.356, -0.047]",-0.207,-0.217,-0.217,14
+grad_x_input,SlowPot_0.5_3,-0.090,"[-0.277, 0.103]",-0.004,-0.090,0.010,14
+grad_x_input,ERD_beta_classspecific,—,—,"0.278 [0.160, 0.387]",—,0.304,14
+grad_x_input,ERD_highgamma_classspecific,—,—,"0.043 [-0.080, 0.165]",—,0.025,14
+grad_x_input,ERD_lowgamma_classspecific,—,—,"0.181 [0.051, 0.305]",—,0.194,14
+grad_x_input,ERD_mu_classspecific,—,—,"0.145 [0.005, 0.279]",—,0.166,14
+grad_x_input,ERD_theta_classspecific,—,—,"0.093 [-0.062, 0.243]",—,0.095,14
+grad_x_input,ERS_beta_rebound_classspecific,—,—,"0.147 [0.014, 0.275]",—,0.172,14
+grad_x_input,TFR_ERD_dB_classspecific,—,—,"0.308 [0.168, 0.435]",—,0.319,14
+integrated_gradients,ERD_theta_L,-0.074,"[-0.210, 0.065]",0.066,-0.086,0.077,14
+integrated_gradients,ERD_theta_R,-0.001,"[-0.138, 0.137]",0.127,0.012,0.103,14
+integrated_gradients,ERD_theta_mag,0.095,"[-0.056, 0.243]",0.095,0.137,0.137,14
+integrated_gradients,ERD_mu_L,-0.137,"[-0.230, -0.041]",0.093,-0.152,0.101,14
+integrated_gradients,ERD_mu_R,-0.107,"[-0.220, 0.008]",0.083,-0.153,0.120,14
+integrated_gradients,ERD_mu_mag,0.084,"[-0.050, 0.215]",0.084,0.102,0.102,14
+integrated_gradients,ERD_beta_L,-0.222,"[-0.322, -0.117]",0.225,-0.253,0.251,14
+integrated_gradients,ERD_beta_R,-0.206,"[-0.298, -0.110]",0.187,-0.260,0.239,14
+integrated_gradients,ERD_beta_mag,0.203,"[0.076, 0.324]",0.203,0.249,0.249,14
+integrated_gradients,ERS_beta_rebound_L,-0.074,"[-0.244, 0.100]",0.123,-0.110,0.159,14
+integrated_gradients,ERS_beta_rebound_R,-0.104,"[-0.219, 0.013]",0.124,-0.149,0.163,14
+integrated_gradients,ERS_beta_rebound_mag,0.128,"[0.014, 0.238]",0.128,0.155,0.155,14
+integrated_gradients,ERD_lowgamma_L,-0.170,"[-0.284, -0.051]",0.174,-0.246,0.194,14
+integrated_gradients,ERD_lowgamma_R,-0.170,"[-0.294, -0.040]",0.139,-0.224,0.154,14
+integrated_gradients,ERD_lowgamma_mag,0.141,"[0.011, 0.267]",0.141,0.185,0.185,14
+integrated_gradients,ERD_highgamma_L,0.045,"[-0.085, 0.172]",0.069,0.037,0.038,14
+integrated_gradients,ERD_highgamma_R,0.066,"[-0.077, 0.207]",0.004,0.068,-0.004,14
+integrated_gradients,ERD_highgamma_mag,0.016,"[-0.091, 0.123]",0.016,0.010,0.010,14
+integrated_gradients,logpow_8_30,-0.050,"[-0.174, 0.075]",-0.125,-0.150,-0.192,14
+integrated_gradients,r2_signed,0.023,"[-0.108, 0.153]",0.066,0.074,0.057,14
+integrated_gradients,r2_abs,0.066,"[-0.055, 0.186]",0.066,0.057,0.057,14
+integrated_gradients,TFR_ERD_dB_L,-0.238,"[-0.355, -0.113]",0.233,-0.260,0.250,14
+integrated_gradients,TFR_ERD_dB_R,-0.200,"[-0.314, -0.081]",0.177,-0.252,0.226,14
+integrated_gradients,TFR_ERD_dB_mag,0.198,"[0.051, 0.336]",0.198,0.248,0.248,14
+integrated_gradients,ITC_4_30,0.015,"[-0.115, 0.145]",0.015,0.004,0.004,14
+integrated_gradients,ERP_abs_0.2_0.8,-0.129,"[-0.255, 0.002]",-0.129,-0.114,-0.114,14
+integrated_gradients,SlowPot_0.5_3,-0.113,"[-0.271, 0.051]",0.105,-0.057,0.095,14
+integrated_gradients,ERD_beta_classspecific,—,—,"0.226 [0.116, 0.330]",—,0.258,14
+integrated_gradients,ERD_highgamma_classspecific,—,—,"0.026 [-0.081, 0.133]",—,0.009,14
+integrated_gradients,ERD_lowgamma_classspecific,—,—,"0.150 [0.033, 0.263]",—,0.165,14
+integrated_gradients,ERD_mu_classspecific,—,—,"0.092 [-0.036, 0.217]",—,0.116,14
+integrated_gradients,ERD_theta_classspecific,—,—,"0.088 [-0.033, 0.207]",—,0.089,14
+integrated_gradients,ERS_beta_rebound_classspecific,—,—,"0.130 [0.011, 0.245]",—,0.155,14
+integrated_gradients,TFR_ERD_dB_classspecific,—,—,"0.232 [0.101, 0.355]",—,0.257,14
+smoothgrad,ERD_theta_L,-0.101,"[-0.263, 0.066]",0.143,-0.095,0.157,14
+smoothgrad,ERD_theta_R,-0.040,"[-0.227, 0.149]",0.125,-0.064,0.087,14
+smoothgrad,ERD_theta_mag,0.143,"[-0.024, 0.302]",0.143,0.144,0.144,14
+smoothgrad,ERD_mu_L,-0.345,"[-0.445, -0.236]",0.213,-0.370,0.230,14
+smoothgrad,ERD_mu_R,-0.322,"[-0.411, -0.227]",0.210,-0.406,0.260,14
+smoothgrad,ERD_mu_mag,0.204,"[0.050, 0.350]",0.204,0.229,0.229,14
+smoothgrad,ERD_beta_L,-0.366,"[-0.429, -0.301]",0.374,-0.398,0.398,14
+smoothgrad,ERD_beta_R,-0.357,"[-0.435, -0.273]",0.352,-0.448,0.398,14
+smoothgrad,ERD_beta_mag,0.365,"[0.258, 0.464]",0.365,0.400,0.400,14
+smoothgrad,ERS_beta_rebound_L,-0.108,"[-0.302, 0.095]",0.196,-0.125,0.196,14
+smoothgrad,ERS_beta_rebound_R,-0.152,"[-0.296, -0.001]",0.222,-0.207,0.266,14
+smoothgrad,ERS_beta_rebound_mag,0.233,"[0.094, 0.364]",0.233,0.254,0.254,14
+smoothgrad,ERD_lowgamma_L,-0.258,"[-0.364, -0.146]",0.256,-0.323,0.287,14
+smoothgrad,ERD_lowgamma_R,-0.289,"[-0.416, -0.151]",0.266,-0.352,0.273,14
+smoothgrad,ERD_lowgamma_mag,0.249,"[0.121, 0.368]",0.249,0.302,0.302,14
+smoothgrad,ERD_highgamma_L,0.073,"[-0.094, 0.236]",0.099,0.091,0.101,14
+smoothgrad,ERD_highgamma_R,0.144,"[-0.020, 0.301]",0.017,0.161,-0.010,14
+smoothgrad,ERD_highgamma_mag,0.036,"[-0.093, 0.163]",0.036,0.040,0.040,14
+smoothgrad,logpow_8_30,-0.082,"[-0.195, 0.033]",-0.220,-0.204,-0.238,14
+smoothgrad,r2_signed,0.017,"[-0.130, 0.163]",0.179,0.009,0.159,14
+smoothgrad,r2_abs,0.179,"[0.052, 0.302]",0.179,0.159,0.159,14
+smoothgrad,TFR_ERD_dB_L,-0.437,"[-0.515, -0.351]",0.432,-0.449,0.436,14
+smoothgrad,TFR_ERD_dB_R,-0.419,"[-0.499, -0.331]",0.395,-0.465,0.406,14
+smoothgrad,TFR_ERD_dB_mag,0.412,"[0.276, 0.532]",0.412,0.429,0.429,14
+smoothgrad,ITC_4_30,-0.016,"[-0.162, 0.131]",-0.016,-0.015,-0.015,14
+smoothgrad,ERP_abs_0.2_0.8,-0.197,"[-0.336, -0.049]",-0.197,-0.198,-0.198,14
+smoothgrad,SlowPot_0.5_3,-0.083,"[-0.248, 0.087]",-0.019,-0.092,0.011,14
+smoothgrad,ERD_beta_classspecific,—,—,"0.361 [0.281, 0.437]",—,0.397,14
+smoothgrad,ERD_highgamma_classspecific,—,—,"0.053 [-0.062, 0.166]",—,0.035,14
+smoothgrad,ERD_lowgamma_classspecific,—,—,"0.255 [0.151, 0.355]",—,0.270,14
+smoothgrad,ERD_mu_classspecific,—,—,"0.208 [0.066, 0.342]",—,0.243,14
+smoothgrad,ERD_theta_classspecific,—,—,"0.125 [-0.019, 0.264]",—,0.120,14
+smoothgrad,ERS_beta_rebound_classspecific,—,—,"0.208 [0.085, 0.325]",—,0.232,14
+smoothgrad,TFR_ERD_dB_classspecific,—,—,"0.410 [0.303, 0.508]",—,0.421,14
+mean4,ERD_theta_L,-0.099,"[-0.252, 0.059]",0.115,-0.110,0.145,14
+mean4,ERD_theta_R,-0.022,"[-0.197, 0.155]",0.122,-0.055,0.097,14
+mean4,ERD_theta_mag,0.122,"[-0.041, 0.279]",0.122,0.146,0.146,14
+mean4,ERD_mu_L,-0.273,"[-0.371, -0.168]",0.171,-0.304,0.191,14
+mean4,ERD_mu_R,-0.245,"[-0.337, -0.148]",0.167,-0.333,0.213,14
+mean4,ERD_mu_mag,0.164,"[0.025, 0.297]",0.164,0.186,0.186,14
+mean4,ERD_beta_L,-0.316,"[-0.395, -0.232]",0.323,-0.346,0.344,14
+mean4,ERD_beta_R,-0.301,"[-0.377, -0.220]",0.294,-0.388,0.339,14
+mean4,ERD_beta_mag,0.311,"[0.198, 0.416]",0.311,0.347,0.347,14
+mean4,ERS_beta_rebound_L,-0.082,"[-0.274, 0.117]",0.165,-0.103,0.178,14
+mean4,ERS_beta_rebound_R,-0.135,"[-0.265, 0.001]",0.185,-0.199,0.233,14
+mean4,ERS_beta_rebound_mag,0.190,"[0.060, 0.313]",0.190,0.216,0.216,14
+mean4,ERD_lowgamma_L,-0.227,"[-0.339, -0.109]",0.224,-0.293,0.246,14
+mean4,ERD_lowgamma_R,-0.243,"[-0.374, -0.103]",0.218,-0.310,0.227,14
+mean4,ERD_lowgamma_mag,0.208,"[0.075, 0.334]",0.208,0.253,0.253,14
+mean4,ERD_highgamma_L,0.063,"[-0.102, 0.224]",0.093,0.082,0.077,14
+mean4,ERD_highgamma_R,0.133,"[-0.021, 0.280]",0.005,0.140,-0.020,14
+mean4,ERD_highgamma_mag,0.029,"[-0.097, 0.154]",0.029,0.026,0.026,14
+mean4,logpow_8_30,-0.072,"[-0.183, 0.040]",-0.191,-0.196,-0.226,14
+mean4,r2_signed,0.026,"[-0.112, 0.163]",0.151,0.051,0.145,14
+mean4,r2_abs,0.151,"[0.030, 0.267]",0.151,0.145,0.145,14
+mean4,TFR_ERD_dB_L,-0.370,"[-0.468, -0.262]",0.366,-0.388,0.375,14
+mean4,TFR_ERD_dB_R,-0.342,"[-0.432, -0.244]",0.321,-0.403,0.348,14
+mean4,TFR_ERD_dB_mag,0.341,"[0.199, 0.469]",0.341,0.373,0.373,14
+mean4,ITC_4_30,-0.009,"[-0.148, 0.131]",-0.009,-0.008,-0.008,14
+mean4,ERP_abs_0.2_0.8,-0.189,"[-0.330, -0.041]",-0.189,-0.198,-0.198,14
+mean4,SlowPot_0.5_3,-0.100,"[-0.273, 0.078]",0.018,-0.085,0.026,14
+mean4,ERD_beta_classspecific,—,—,"0.312 [0.222, 0.396]",—,0.345,14
+mean4,ERD_highgamma_classspecific,—,—,"0.044 [-0.071, 0.157]",—,0.027,14
+mean4,ERD_lowgamma_classspecific,—,—,"0.216 [0.101, 0.326]",—,0.232,14
+mean4,ERD_mu_classspecific,—,—,"0.167 [0.035, 0.293]",—,0.207,14
+mean4,ERD_theta_classspecific,—,—,"0.105 [-0.036, 0.242]",—,0.113,14
+mean4,ERS_beta_rebound_classspecific,—,—,"0.177 [0.056, 0.292]",—,0.203,14
+mean4,TFR_ERD_dB_classspecific,—,—,"0.346 [0.230, 0.452]",—,0.366,14

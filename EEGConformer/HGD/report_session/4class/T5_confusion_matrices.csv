@@ -1,0 +1,33 @@
+Method,True class,pred feet,pred left_hand,pred rest,pred right_hand
+22ch,feet,501,7,43,9
+22ch,left_hand,2,511,1,46
+22ch,rest,33,5,515,7
+22ch,right_hand,3,50,2,505
+Ours,feet,508,12,31,9
+Ours,left_hand,5,495,6,54
+Ours,rest,38,9,503,10
+Ours,right_hand,5,59,2,494
+CSP,feet,486,16,42,16
+CSP,left_hand,6,477,3,74
+CSP,rest,61,8,480,11
+CSP,right_hand,6,60,2,492
+RLF,feet,517,13,18,12
+RLF,left_hand,7,483,3,67
+RLF,rest,54,8,489,9
+RLF,right_hand,3,64,2,491
+MI,feet,512,10,24,14
+MI,left_hand,3,482,2,73
+MI,rest,56,10,483,11
+MI,right_hand,6,72,3,479
+Fixed sensorimotor,feet,506,12,30,12
+Fixed sensorimotor,left_hand,4,495,2,59
+Fixed sensorimotor,rest,61,7,487,5
+Fixed sensorimotor,right_hand,8,62,3,487
+ERD-only,feet,505,11,25,19
+ERD-only,left_hand,9,487,1,63
+ERD-only,rest,91,9,448,12
+ERD-only,right_hand,8,72,2,478
+Random (mean of draws),feet,2473,60,179,88
+Random (mean of draws),left_hand,25,2366,16,393
+Random (mean of draws),rest,291,43,2413,53
+Random (mean of draws),right_hand,24,353,16,2407
